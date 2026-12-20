@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="intro">
+      <h1>Rock, Paper, Scissors.</h1>
+      <p class="subtitle">Pick one. See what happens.</p>
+    </header>
+
+    <section class="play">
+      <p class="section-label">CHOOSE YOUR MOVE</p>
+
+      <div class="choices">
+        <button class="choice" id="rock" type="button">
+          <span class="hand">✊</span><span>Rock</span>
+        </button>
+        <button class="choice" id="paper" type="button">
+          <span class="hand">✋</span><span>Paper</span>
+        </button>
+        <button class="choice" id="scissors" type="button">
+          <span class="hand">✌️</span><span>Scissors</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="result" id="result" hidden>
+      <h2 id="result-message"></h2>
+
+      <div class="played-moves">
+        <div>
+          <span class="move-label">YOU PLAYED</span>
+          <p id="your-move"></p>
+        </div>
+        <div>
+          <span class="move-label">COMPUTER PLAYED</span>
+          <p id="computer-move"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="score-section">
+      <div class="score-board">
+        <div class="score">
+          <span>YOU</span>
+          <strong id="user-score">00</strong>
+        </div>
+        <span class="score-dash">—</span>
+        <div class="score">
+          <span>COMPUTER</span>
+          <strong id="computer-score">00</strong>
+        </div>
+      </div>
+
+      <div class="score-footer">
+        <span id="round-count">NO ROUNDS PLAYED YET</span>
+        <button id="reset" type="button">Reset game ↺</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
